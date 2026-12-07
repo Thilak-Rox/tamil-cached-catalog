@@ -358,6 +358,13 @@
       "description": ""
     },
     {
+      "id": "tt1535109",
+      "type": "movie",
+      "name": "Captain Phillips",
+      "poster": "https://images.metahub.space/poster/medium/tt1535109/img",
+      "description": ""
+    },
+    {
       "id": "tt0162222",
       "type": "movie",
       "name": "Cast Away",
@@ -383,6 +390,13 @@
       "type": "movie",
       "name": "The Batman",
       "poster": "https://images.metahub.space/poster/medium/tt1877830/img",
+      "description": ""
+    },
+    {
+      "id": "tt1302006",
+      "type": "movie",
+      "name": "The Irishman",
+      "poster": "https://images.metahub.space/poster/medium/tt1302006/img",
       "description": ""
     },
     {
@@ -2425,7 +2439,7 @@
     {
       "id": "tt6604188",
       "type": "movie",
-      "name": "TRON: Ares",
+      "name": "Tron: Ares",
       "poster": "https://images.metahub.space/poster/medium/tt6604188/img",
       "description": ""
     },
