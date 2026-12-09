@@ -1457,13 +1457,6 @@
       "description": ""
     },
     {
-      "id": "tt9900782",
-      "type": "movie",
-      "name": "Kaithi",
-      "poster": "https://images.metahub.space/poster/medium/tt9900782/img",
-      "description": ""
-    },
-    {
       "id": "tt1639426",
       "type": "movie",
       "name": "Udaan",
@@ -1853,6 +1846,13 @@
       "type": "movie",
       "name": "Thalapathi",
       "poster": "https://images.metahub.space/poster/medium/tt0101649/img",
+      "description": ""
+    },
+    {
+      "id": "tt9900782",
+      "type": "movie",
+      "name": "Kaithi",
+      "poster": "https://images.metahub.space/poster/medium/tt9900782/img",
       "description": ""
     },
     {
