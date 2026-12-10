@@ -1907,7 +1907,7 @@
     {
       "id": "tt7349950",
       "type": "movie",
-      "name": "It Chapter Two",
+      "name": "IT Chapter Two",
       "poster": "https://images.metahub.space/poster/medium/tt7349950/img",
       "description": ""
     },
@@ -2577,13 +2577,6 @@
       "description": ""
     },
     {
-      "id": "tt1440129",
-      "type": "movie",
-      "name": "Battleship",
-      "poster": "https://images.metahub.space/poster/medium/tt1440129/img",
-      "description": ""
-    },
-    {
       "id": "tt3300542",
       "type": "movie",
       "name": "London Has Fallen",
@@ -2644,6 +2637,13 @@
       "type": "movie",
       "name": "Back in Action",
       "poster": "https://images.metahub.space/poster/medium/tt21191806/img",
+      "description": ""
+    },
+    {
+      "id": "tt1440129",
+      "type": "movie",
+      "name": "Battleship",
+      "poster": "https://images.metahub.space/poster/medium/tt1440129/img",
       "description": ""
     },
     {
