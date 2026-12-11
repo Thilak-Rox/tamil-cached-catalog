@@ -731,7 +731,7 @@
     {
       "id": "tt1396484",
       "type": "movie",
-      "name": "It",
+      "name": "IT",
       "poster": "https://images.metahub.space/poster/medium/tt1396484/img",
       "description": ""
     },
@@ -1072,13 +1072,6 @@
       "description": ""
     },
     {
-      "id": "tt7526136",
-      "type": "movie",
-      "name": "Heart of the Beast",
-      "poster": "https://images.metahub.space/poster/medium/tt7526136/img",
-      "description": ""
-    },
-    {
       "id": "tt0800369",
       "type": "movie",
       "name": "Thor",
@@ -1167,6 +1160,13 @@
       "type": "movie",
       "name": "Juror #2",
       "poster": "https://images.metahub.space/poster/medium/tt27403986/img",
+      "description": ""
+    },
+    {
+      "id": "tt7526136",
+      "type": "movie",
+      "name": "Heart of the Beast",
+      "poster": "https://images.metahub.space/poster/medium/tt7526136/img",
       "description": ""
     },
     {
@@ -2066,13 +2066,6 @@
       "description": ""
     },
     {
-      "id": "tt15047880",
-      "type": "movie",
-      "name": "Disclosure Day",
-      "poster": "https://images.metahub.space/poster/medium/tt15047880/img",
-      "description": ""
-    },
-    {
       "id": "tt4046784",
       "type": "movie",
       "name": "Maze Runner: The Scorch Trials",
@@ -2217,6 +2210,13 @@
       "type": "movie",
       "name": "War Machine",
       "poster": "https://images.metahub.space/poster/medium/tt15940132/img",
+      "description": ""
+    },
+    {
+      "id": "tt15047880",
+      "type": "movie",
+      "name": "Disclosure Day",
+      "poster": "https://images.metahub.space/poster/medium/tt15047880/img",
       "description": ""
     },
     {
