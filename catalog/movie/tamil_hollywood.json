@@ -1268,6 +1268,13 @@
       "description": ""
     },
     {
+      "id": "tt18259086",
+      "type": "movie",
+      "name": "Sonic the Hedgehog 3",
+      "poster": "https://images.metahub.space/poster/medium/tt18259086/img",
+      "description": ""
+    },
+    {
       "id": "tt3385516",
       "type": "movie",
       "name": "X-Men: Apocalypse",
@@ -1398,13 +1405,6 @@
       "type": "movie",
       "name": "The Equalizer 3",
       "poster": "https://images.metahub.space/poster/medium/tt17024450/img",
-      "description": ""
-    },
-    {
-      "id": "tt18259086",
-      "type": "movie",
-      "name": "Sonic the Hedgehog 3",
-      "poster": "https://images.metahub.space/poster/medium/tt18259086/img",
       "description": ""
     },
     {
