@@ -218,13 +218,6 @@
       "description": ""
     },
     {
-      "id": "tt9179430",
-      "type": "movie",
-      "name": "Vikram",
-      "poster": "https://images.metahub.space/poster/medium/tt9179430/img",
-      "description": ""
-    },
-    {
       "id": "tt5764096",
       "type": "movie",
       "name": "Hindi Medium",
@@ -2224,6 +2217,13 @@
       "type": "movie",
       "name": "Atrangi Re",
       "poster": "https://images.metahub.space/poster/medium/tt9766332/img",
+      "description": ""
+    },
+    {
+      "id": "tt9179430",
+      "type": "movie",
+      "name": "Vikram",
+      "poster": "https://images.metahub.space/poster/medium/tt9179430/img",
       "description": ""
     },
     {
