@@ -827,6 +827,13 @@
       "description": ""
     },
     {
+      "id": "tt3228774",
+      "type": "movie",
+      "name": "Cruella",
+      "poster": "https://images.metahub.space/poster/medium/tt3228774/img",
+      "description": ""
+    },
+    {
       "id": "tt3183660",
       "type": "movie",
       "name": "Fantastic Beasts and Where to Find Them",
@@ -2182,6 +2189,13 @@
       "type": "movie",
       "name": "The Beekeeper",
       "poster": "https://images.metahub.space/poster/medium/tt15314262/img",
+      "description": ""
+    },
+    {
+      "id": "tt7985704",
+      "type": "movie",
+      "name": "Operation Fortune: Ruse de Guerre",
+      "poster": "https://images.metahub.space/poster/medium/tt7985704/img",
       "description": ""
     },
     {
