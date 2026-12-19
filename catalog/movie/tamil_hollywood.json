@@ -1359,13 +1359,6 @@
       "description": ""
     },
     {
-      "id": "tt1517268",
-      "type": "movie",
-      "name": "Barbie",
-      "poster": "https://images.metahub.space/poster/medium/tt1517268/img",
-      "description": ""
-    },
-    {
       "id": "tt0242653",
       "type": "movie",
       "name": "The Matrix Revolutions",
@@ -1524,6 +1517,13 @@
       "type": "movie",
       "name": "Final Destination Bloodlines",
       "poster": "https://images.metahub.space/poster/medium/tt9619824/img",
+      "description": ""
+    },
+    {
+      "id": "tt1517268",
+      "type": "movie",
+      "name": "Barbie",
+      "poster": "https://images.metahub.space/poster/medium/tt1517268/img",
       "description": ""
     },
     {
