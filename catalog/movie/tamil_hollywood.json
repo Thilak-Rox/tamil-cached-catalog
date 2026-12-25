@@ -1051,13 +1051,6 @@
       "description": ""
     },
     {
-      "id": "tt4495098",
-      "type": "movie",
-      "name": "Gran Turismo",
-      "poster": "https://images.metahub.space/poster/medium/tt4495098/img",
-      "description": ""
-    },
-    {
       "id": "tt20969586",
       "type": "movie",
       "name": "Thunderbolts*",
@@ -1846,6 +1839,13 @@
       "type": "movie",
       "name": "Terminator Salvation",
       "poster": "https://images.metahub.space/poster/medium/tt0438488/img",
+      "description": ""
+    },
+    {
+      "id": "tt0099700",
+      "type": "movie",
+      "name": "Gremlins 2: The New Batch",
+      "poster": "https://images.metahub.space/poster/medium/tt0099700/img",
       "description": ""
     },
     {
