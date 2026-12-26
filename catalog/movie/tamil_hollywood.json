@@ -1114,13 +1114,6 @@
       "description": ""
     },
     {
-      "id": "tt5095030",
-      "type": "movie",
-      "name": "Ant-Man and the Wasp",
-      "poster": "https://images.metahub.space/poster/medium/tt5095030/img",
-      "description": ""
-    },
-    {
       "id": "tt6048922",
       "type": "movie",
       "name": "Greyhound",
@@ -1230,6 +1223,13 @@
       "type": "movie",
       "name": "The Magnificent Seven",
       "poster": "https://images.metahub.space/poster/medium/tt2404435/img",
+      "description": ""
+    },
+    {
+      "id": "tt5095030",
+      "type": "movie",
+      "name": "Ant-Man and the Wasp",
+      "poster": "https://images.metahub.space/poster/medium/tt5095030/img",
       "description": ""
     },
     {
