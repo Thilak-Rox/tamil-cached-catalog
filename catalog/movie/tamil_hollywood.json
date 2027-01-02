@@ -820,6 +820,13 @@
       "description": ""
     },
     {
+      "id": "tt32547691",
+      "type": "movie",
+      "name": "Pressure",
+      "poster": "https://images.metahub.space/poster/medium/tt32547691/img",
+      "description": ""
+    },
+    {
       "id": "tt0455944",
       "type": "movie",
       "name": "The Equalizer",
@@ -1793,6 +1800,13 @@
       "description": ""
     },
     {
+      "id": "tt10999120",
+      "type": "movie",
+      "name": "Spirited",
+      "poster": "https://images.metahub.space/poster/medium/tt10999120/img",
+      "description": ""
+    },
+    {
       "id": "tt10545296",
       "type": "movie",
       "name": "The Hunger Games: The Ballad of Songbirds & Snakes",
@@ -1804,6 +1818,13 @@
       "type": "movie",
       "name": "The Accountant\u00b2",
       "poster": "https://images.metahub.space/poster/medium/tt7068946/img",
+      "description": ""
+    },
+    {
+      "id": "tt21357150",
+      "type": "movie",
+      "name": "Avengers: Doomsday",
+      "poster": "https://images.metahub.space/poster/medium/tt21357150/img",
       "description": ""
     },
     {
